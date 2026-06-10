@@ -113,21 +113,7 @@
   }
 }
 
-/* Hide Lovable badge visually but keep it in DOM */
-#lovable-badge,
-[id^="lovable-badge"],
-a[href*="lovable.dev"][target="_blank"],
-iframe[src*="lovable.dev/badge"] {
-  opacity: 0 !important;
-  pointer-events: none !important;
-  width: 1px !important;
-  height: 1px !important;
-  position: fixed !important;
-  bottom: 0 !important;
-  right: 0 !important;
-  overflow: hidden !important;
-  clip: rect(0 0 0 0) !important;
-}
+
 
 
 @layer utilities {
